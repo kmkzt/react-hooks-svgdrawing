@@ -1,3 +1,9 @@
+> [!WARNING]
+> **This repository is no longer maintained and has been archived (2026-11).**
+> The published npm package(s) remain available, but no further updates, bug fixes or security patches will be made.
+> Consider @svg-drawing/react (also unmaintained) or a fork.
+> Feel free to fork it. / このリポジトリはメンテナンスを終了し、アーカイブしました。npm パッケージはそのまま使えますが、今後の更新はありません。
+
 # react-hooks-svgdrawing
 
 [![npm version](https://badge.fury.io/js/react-hooks-svgdrawing.svg)](https://www.npmjs.com/package/react-hooks-svgdrawing) [![npm download](https://img.shields.io/npm/dt/react-hooks-svgdrawing.svg)](https://www.npmjs.com/package/react-hooks-svgdrawing)
